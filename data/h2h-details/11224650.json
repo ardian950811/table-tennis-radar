@@ -1,0 +1,60 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11224650",
+      "sport_id": "92",
+      "time": "1767632700",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1027826",
+        "name": "David Hons",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "681906",
+        "name": "Vlastimil Kaisler",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "1-3",
+      "scores": {
+        "1": {
+          "home": "9",
+          "away": "11"
+        },
+        "2": {
+          "home": "11",
+          "away": "7"
+        },
+        "3": {
+          "home": "11",
+          "away": "13"
+        },
+        "4": {
+          "home": "9",
+          "away": "11"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "86174",
+          "name": "Hall 43 - B3",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795578213"
+    }
+  ]
+}

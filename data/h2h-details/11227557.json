@@ -1,0 +1,64 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11227557",
+      "sport_id": "92",
+      "time": "1767702000",
+      "time_status": "3",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "817312",
+        "name": "Bartlomiej Wisniewski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "312241",
+        "name": "Michal Minda",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": "2-3",
+      "scores": {
+        "1": {
+          "home": "12",
+          "away": "10"
+        },
+        "2": {
+          "home": "12",
+          "away": "14"
+        },
+        "3": {
+          "home": "17",
+          "away": "15"
+        },
+        "4": {
+          "home": "4",
+          "away": "11"
+        },
+        "5": {
+          "home": "9",
+          "away": "11"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "82809",
+          "name": "HSC 2",
+          "city": "Czestochowa",
+          "country": "Poland",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795575952"
+    }
+  ]
+}
