@@ -1,0 +1,64 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11247873",
+      "sport_id": "92",
+      "time": "1768131000",
+      "time_status": "3",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1157769",
+        "name": "Matej Becak",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "686100",
+        "name": "Jakub Levicky",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "2-3",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "8"
+        },
+        "2": {
+          "home": "9",
+          "away": "11"
+        },
+        "3": {
+          "home": "11",
+          "away": "7"
+        },
+        "4": {
+          "home": "16",
+          "away": "18"
+        },
+        "5": {
+          "home": "10",
+          "away": "12"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "76889",
+          "name": "A18 - Liga PRO",
+          "city": "Ostrava",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795557113"
+    }
+  ]
+}
