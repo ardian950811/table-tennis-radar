@@ -1,0 +1,60 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11242787",
+      "sport_id": "92",
+      "time": "1767970800",
+      "time_status": "3",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1157769",
+        "name": "Matej Becak",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "798449",
+        "name": "Marek Blejchar",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "3-1",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "13"
+        },
+        "2": {
+          "home": "12",
+          "away": "10"
+        },
+        "3": {
+          "home": "11",
+          "away": "7"
+        },
+        "4": {
+          "home": "13",
+          "away": "11"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "76889",
+          "name": "A18 - Liga PRO",
+          "city": "Ostrava",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795562339"
+    }
+  ]
+}
