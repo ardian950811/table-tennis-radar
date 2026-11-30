@@ -1,0 +1,47 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11264286",
+      "sport_id": "92",
+      "time": "1768454700",
+      "time_status": "3",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "329031",
+        "name": "Oleksandr Dukhovenko",
+        "image_id": 0,
+        "cc": "ua"
+      },
+      "away": {
+        "id": "324248",
+        "name": "Roman Cherevko",
+        "image_id": 0,
+        "cc": "ua"
+      },
+      "ss": "0-3",
+      "scores": {
+        "1": {
+          "home": "4",
+          "away": "11"
+        },
+        "2": {
+          "home": "4",
+          "away": "11"
+        },
+        "3": {
+          "home": "12",
+          "away": "14"
+        }
+      },
+      "timeline": [],
+      "inplay_created_at": "1768454292",
+      "inplay_updated_at": "1768454764",
+      "bet365_id": "188010820"
+    }
+  ]
+}
