@@ -1,0 +1,41 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11252764",
+      "sport_id": "92",
+      "time": "1768071300",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "964747",
+        "name": "Daniel Zelezny",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "696675",
+        "name": "Jean-Baptiste Cousin",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": "0-3",
+      "timeline": [],
+      "extra": {
+        "stadium_data": {
+          "id": "69585",
+          "name": "Czech 6",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795550903"
+    }
+  ]
+}
