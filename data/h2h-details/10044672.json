@@ -1,0 +1,59 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "10044672",
+      "sport_id": "92",
+      "time": "1748951700",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1084329",
+        "name": "Jan Vonasek",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "383509",
+        "name": "Jonas Kulveit",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": "0-3",
+      "scores": {
+        "1": {
+          "home": "5",
+          "away": "11"
+        },
+        "2": {
+          "home": "10",
+          "away": "12"
+        },
+        "3": {
+          "home": "9",
+          "away": "11"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "69581",
+          "name": "Czech 4",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "inplay_created_at": "0",
+      "inplay_updated_at": "0",
+      "confirmed_at": "1765153670",
+      "bet365_id": "175705464"
+    }
+  ]
+}
