@@ -1,0 +1,64 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11294268",
+      "sport_id": "92",
+      "time": "1768817700",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "752818",
+        "name": "Patrik Jokiel",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "721339",
+        "name": "Jan Przybyla",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "3-2",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "8"
+        },
+        "2": {
+          "home": "4",
+          "away": "11"
+        },
+        "3": {
+          "home": "14",
+          "away": "16"
+        },
+        "4": {
+          "home": "11",
+          "away": "9"
+        },
+        "5": {
+          "home": "11",
+          "away": "8"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "86178",
+          "name": "Hall 51 - H1",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795060874"
+    }
+  ]
+}

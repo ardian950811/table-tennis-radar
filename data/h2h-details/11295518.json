@@ -1,0 +1,56 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11295518",
+      "sport_id": "92",
+      "time": "1768835100",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "832002",
+        "name": "Ladislav Vosyka",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "711626",
+        "name": "Radim Pokorny",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "3-0",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "7"
+        },
+        "2": {
+          "home": "11",
+          "away": "4"
+        },
+        "3": {
+          "home": "12",
+          "away": "10"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "86174",
+          "name": "Hall 43 - B3",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795059581"
+    }
+  ]
+}

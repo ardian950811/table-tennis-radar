@@ -1,0 +1,60 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11292477",
+      "sport_id": "92",
+      "time": "1768773000",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "945080",
+        "name": "Antonin Baros",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "684566",
+        "name": "Jan Skvrna",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "3-1",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "6"
+        },
+        "2": {
+          "home": "7",
+          "away": "11"
+        },
+        "3": {
+          "home": "21",
+          "away": "19"
+        },
+        "4": {
+          "home": "12",
+          "away": "10"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "86184",
+          "name": "Hall 54 - H4",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795062615"
+    }
+  ]
+}

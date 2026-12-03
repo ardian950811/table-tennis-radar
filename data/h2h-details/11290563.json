@@ -1,0 +1,60 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "11290563",
+      "sport_id": "92",
+      "time": "1768749300",
+      "time_status": "3",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "721339",
+        "name": "Jan Przybyla",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "686907",
+        "name": "Jiri Vanous",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": "3-1",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "7"
+        },
+        "2": {
+          "home": "9",
+          "away": "11"
+        },
+        "3": {
+          "home": "11",
+          "away": "7"
+        },
+        "4": {
+          "home": "11",
+          "away": "7"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "86182",
+          "name": "Hall 53 - H3",
+          "city": "Prague",
+          "country": "Czechia",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1795064366"
+    }
+  ]
+}
