@@ -108,7 +108,9 @@ jobs:
           ' data/upcoming.json data/inplay.json data/ended.json > /tmp/event-ids.txt
 
           COUNT=0
-          MAX_HISTORY_PER_RUN=100
+          MAX_HISTORY_PER_RUN=300
+
+          echo "Incontri da controllare: $(wc -l < /tmp/event-ids.txt)"
 
           while read -r EVENT_ID; do
             [ -n "$EVENT_ID" ] || continue
@@ -119,7 +121,7 @@ jobs:
             fi
 
             if [ "$COUNT" -ge "$MAX_HISTORY_PER_RUN" ]; then
-              echo "History limit reached"
+              echo "Limite di 300 nuovi storici raggiunto"
               break
             fi
 
@@ -137,9 +139,11 @@ jobs:
                 COUNT=$((COUNT + 1))
               else
                 rm -f "$FILE.tmp"
+                echo "Storico non valido per $EVENT_ID"
               fi
             else
               rm -f "$FILE.tmp"
+              echo "Download non riuscito per $EVENT_ID"
             fi
 
             sleep 0.2
@@ -167,6 +171,8 @@ jobs:
 
           COUNT=0
           MAX_DETAILS_PER_RUN=100
+
+          echo "Dettagli H2H ancora da scaricare: $(wc -l < /tmp/missing-h2h-ids.txt)"
 
           while [ -s /tmp/missing-h2h-ids.txt ] && [ "$COUNT" -lt "$MAX_DETAILS_PER_RUN" ]; do
             IDS=$(head -n 10 /tmp/missing-h2h-ids.txt | paste -sd, -)
@@ -260,3 +266,4 @@ jobs:
 
           echo "Impossibile aggiornare GitHub"
           exit 1
+          
