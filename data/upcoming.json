@@ -3,2014 +3,9 @@
   "pager": {
     "page": 1,
     "per_page": 50,
-    "total": 466
+    "total": 416
   },
   "results": [
-    {
-      "id": "13547239",
-      "sport_id": "92",
-      "time": "1796288100",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "833546",
-        "name": "Fabian Sikora",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "681303",
-        "name": "Jakub Nowak",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13547251",
-      "sport_id": "92",
-      "time": "1796288400",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1144340",
-        "name": "Oliver Vincenec",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "918072",
-        "name": "Pawel Adamus",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13547314",
-      "sport_id": "92",
-      "time": "1796288400",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "314227",
-        "name": "Mateusz Galus",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "783710",
-        "name": "Dawid Stapor",
-        "image_id": 0,
-        "cc": "pl"
-      },
-      "ss": null
-    },
-    {
-      "id": "13547259",
-      "sport_id": "92",
-      "time": "1796288700",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "747674",
-        "name": "Adam Linek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "695970",
-        "name": "Jakub Lamperski",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13547349",
-      "sport_id": "92",
-      "time": "1796289000",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "801857",
-        "name": "Kacper Slawinski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "970800",
-        "name": "Dawid Pelczar",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13545695",
-      "sport_id": "92",
-      "time": "1796289300",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1226293",
-        "name": "Jaroslav Sindler",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1229224",
-        "name": "Lukas Krupnik Jr",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "o_away": {
-        "id": "938950",
-        "name": "Lukas Krupnik Jnr",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205618157"
-    },
-    {
-      "id": "13544897",
-      "sport_id": "92",
-      "time": "1796289600",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "326672",
-        "name": "Vasily Kondratenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_home": {
-        "id": "332222",
-        "name": "Vasyl Kondratenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "384386",
-        "name": "Oleksandr Osadchyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613158"
-    },
-    {
-      "id": "13547293",
-      "sport_id": "92",
-      "time": "1796289600",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1144007",
-        "name": "Marian Lebek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1212843",
-        "name": "Pawel Kurek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544999",
-      "sport_id": "92",
-      "time": "1796289900",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1242458",
-        "name": "Illia Fokin",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "782242",
-        "name": "Oleh Martynenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613157"
-    },
-    {
-      "id": "13545703",
-      "sport_id": "92",
-      "time": "1796289900",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1084329",
-        "name": "Jan Vonasek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "990071",
-        "name": "David Vesecky",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205619610"
-    },
-    {
-      "id": "13542839",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "606056",
-        "name": "Vaclav Hruska Sr",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "o_home": {
-        "id": "730632",
-        "name": "Vaclav Hruska Snr",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "607888",
-        "name": "Lubor Sulava",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598450"
-    },
-    {
-      "id": "13543113",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "391465",
-        "name": "Vaclav Dolezal",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "376441",
-        "name": "Milan Smrcek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598449"
-    },
-    {
-      "id": "13543117",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "891882",
-        "name": "Jaroslav Bresky",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "359407",
-        "name": "Jaroslav Prokupek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598451"
-    },
-    {
-      "id": "13543145",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "683476",
-        "name": "Dalimil Machander",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "798449",
-        "name": "Marek Blejchar",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598453"
-    },
-    {
-      "id": "13543256",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "683681",
-        "name": "Radomir Revay",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "775019",
-        "name": "Pavel Wawrosz",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598452"
-    },
-    {
-      "id": "13543454",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "319111",
-        "name": "Krzysztof Kapik",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "318305",
-        "name": "Maksymilian Miastowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205597699"
-    },
-    {
-      "id": "13544914",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1180521",
-        "name": "Sergii Sideltsev",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1107381",
-        "name": "Viacheslav Simchuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613154"
-    },
-    {
-      "id": "13544992",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "324012",
-        "name": "Dmytro Kunchurov",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1126413",
-        "name": "Stanislav Kuzko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613153"
-    },
-    {
-      "id": "13545099",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "695584",
-        "name": "Serhii Miroshnychenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "695723",
-        "name": "Dmytro Prylepa",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613155"
-    },
-    {
-      "id": "13545714",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "748305",
-        "name": "Pawel Gola",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "314459",
-        "name": "Jakub Chojnacki",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13547315",
-      "sport_id": "92",
-      "time": "1796290200",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "312241",
-        "name": "Michal Minda",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "820666",
-        "name": "Milosz Kukawka",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13543220",
-      "sport_id": "92",
-      "time": "1796290500",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1013489",
-        "name": "Mateusz Sikon",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "684021",
-        "name": "Damian Fira",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205597684"
-    },
-    {
-      "id": "13544964",
-      "sport_id": "92",
-      "time": "1796290500",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "328434",
-        "name": "Oleksandr Leonenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "391979",
-        "name": "Oleh Volynets",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613151"
-    },
-    {
-      "id": "13544973",
-      "sport_id": "92",
-      "time": "1796290500",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1251056",
-        "name": "Ihor Sukovatyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "836252",
-        "name": "Oleksandr Pohonov",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613152"
-    },
-    {
-      "id": "13547335",
-      "sport_id": "92",
-      "time": "1796290500",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "707970",
-        "name": "Blazej Warpas",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1134484",
-        "name": "Krzysztof Hetnar",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544995",
-      "sport_id": "92",
-      "time": "1796291400",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "328525",
-        "name": "Sergii Skhabitskiy",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "326130",
-        "name": "Oleksandr Mytsyk",
-        "image_id": 0,
-        "cc": "ua"
-      },
-      "ss": null,
-      "bet365_id": "205613149"
-    },
-    {
-      "id": "13545011",
-      "sport_id": "92",
-      "time": "1796291700",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "355264",
-        "name": "Mykhailo Vivatenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "339750",
-        "name": "Mykolay Treschetka",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_away": {
-        "id": "330138",
-        "name": "Mykola Treshchetka",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613148"
-    },
-    {
-      "id": "13545709",
-      "sport_id": "92",
-      "time": "1796291700",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "464706",
-        "name": "Vaclav Hejda Jr",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_home": {
-        "id": "741934",
-        "name": "Vaclav Hejda Jnr",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "990071",
-        "name": "David Vesecky",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205619611"
-    },
-    {
-      "id": "13543165",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "684569",
-        "name": "Mateusz Rutkowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "314356",
-        "name": "Jakub Kuzmicz",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205597715"
-    },
-    {
-      "id": "13544129",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1234874",
-        "name": "Bartosz Sulkowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "747674",
-        "name": "Adam Linek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544944",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1095923",
-        "name": "Oleh Miklukha",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "326857",
-        "name": "Oleh Ponomarenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613145"
-    },
-    {
-      "id": "13545022",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "695585",
-        "name": "Oleksandr Ziakun",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "617972",
-        "name": "Oleksandr Syksa",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613147"
-    },
-    {
-      "id": "13545214",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1085777",
-        "name": "Pavlo Shulhachyk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1343644",
-        "name": "Vadym Bezpalyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613146"
-    },
-    {
-      "id": "13546650",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1350801",
-        "name": "Arkadiusz Krolak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1184245",
-        "name": "Wojciech Urban",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13547153",
-      "sport_id": "92",
-      "time": "1796292000",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "750669",
-        "name": "Jan Masternak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "747620",
-        "name": "Marcin Stepien",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544949",
-      "sport_id": "92",
-      "time": "1796292300",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "378073",
-        "name": "Ihor Emets",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "373711",
-        "name": "Anatolii Kovalenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613143"
-    },
-    {
-      "id": "13545023",
-      "sport_id": "92",
-      "time": "1796292300",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "382358",
-        "name": "Bohdan Chaikovskyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "950489",
-        "name": "Dmytro Shchegelskyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613144"
-    },
-    {
-      "id": "13544950",
-      "sport_id": "92",
-      "time": "1796292900",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "942464",
-        "name": "Martin Vorel",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "700529",
-        "name": "Marian Melisek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613142"
-    },
-    {
-      "id": "13543240",
-      "sport_id": "92",
-      "time": "1796293200",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "319111",
-        "name": "Krzysztof Kapik",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "883646",
-        "name": "Krzysztof Wloczko",
-        "image_id": 0,
-        "cc": "pl"
-      },
-      "ss": null,
-      "bet365_id": "205597716"
-    },
-    {
-      "id": "13544977",
-      "sport_id": "92",
-      "time": "1796293200",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "384386",
-        "name": "Oleksandr Osadchyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1100405",
-        "name": "Mykhailo Khalenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613141"
-    },
-    {
-      "id": "13546696",
-      "sport_id": "92",
-      "time": "1796293200",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "312241",
-        "name": "Michal Minda",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "816731",
-        "name": "Maciej Kolek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13545700",
-      "sport_id": "92",
-      "time": "1796293500",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "560213",
-        "name": "Michal Brozek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1084329",
-        "name": "Jan Vonasek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205619613"
-    },
-    {
-      "id": "13546695",
-      "sport_id": "92",
-      "time": "1796293500",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1140286",
-        "name": "Pawel Slosarczyk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "684021",
-        "name": "Damian Fira",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13546984",
-      "sport_id": "92",
-      "time": "1796293500",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1171254",
-        "name": "Michal Paszkiewicz",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "898479",
-        "name": "Bartlomiej Mrugala",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544903",
-      "sport_id": "92",
-      "time": "1796293800",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "695584",
-        "name": "Serhii Miroshnychenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "707928",
-        "name": "Oleksandr Lyman",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613139"
-    },
-    {
-      "id": "13545057",
-      "sport_id": "92",
-      "time": "1796293800",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1193243",
-        "name": "Miroslav Cervenka",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1014661",
-        "name": "Tomas Holomek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613136"
-    },
-    {
-      "id": "13545113",
-      "sport_id": "92",
-      "time": "1796293800",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "324012",
-        "name": "Dmytro Kunchurov",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1351602",
-        "name": "Serhii Solovko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613137"
-    },
-    {
-      "id": "13545202",
-      "sport_id": "92",
-      "time": "1796293800",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1180521",
-        "name": "Sergii Sideltsev",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1107437",
-        "name": "Mykola Pohorilyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613138"
-    },
-    {
-      "id": "13544835",
-      "sport_id": "92",
-      "time": "1796294100",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1251056",
-        "name": "Ihor Sukovatyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1026205",
-        "name": "Gregory Kuzmenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613135"
-    },
-    {
-      "id": "13545021",
-      "sport_id": "92",
-      "time": "1796294100",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "326442",
-        "name": "Andrii Martyniuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "328434",
-        "name": "Oleksandr Leonenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613134"
-    },
-    {
-      "id": "13543184",
-      "sport_id": "92",
-      "time": "1796294400",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "637189",
-        "name": "Konrad Staszczyk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "318305",
-        "name": "Maksymilian Miastowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205597717"
-    },
-    {
-      "id": "13545684",
-      "sport_id": "92",
-      "time": "1796294400",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "619647",
-        "name": "Jan Krupnik",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "765074",
-        "name": "Radek Sedlacek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205618627"
-    },
-    {
-      "id": "13543524",
-      "sport_id": "92",
-      "time": "1796294700",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "728442",
-        "name": "Jakub Zochniak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "820666",
-        "name": "Milosz Kukawka",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544993",
-      "sport_id": "92",
-      "time": "1796294700",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1122807",
-        "name": "Josef Hanacek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1051995",
-        "name": "Adam Dvoracek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613133"
-    },
-    {
-      "id": "13545673",
-      "sport_id": "92",
-      "time": "1796294700",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1024924",
-        "name": "Dominik Pawlik",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "328841",
-        "name": "Anton Veliiev",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205618696"
-    },
-    {
-      "id": "13544910",
-      "sport_id": "92",
-      "time": "1796295000",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "326672",
-        "name": "Vasily Kondratenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_home": {
-        "id": "332222",
-        "name": "Vasyl Kondratenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1123691",
-        "name": "Maksym Stetsenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613132"
-    },
-    {
-      "id": "13546649",
-      "sport_id": "92",
-      "time": "1796295000",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "616813",
-        "name": "Mikolaj Lukaszewski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1013489",
-        "name": "Mateusz Sikon",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13542673",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "770032",
-        "name": "Miloslav Lubas",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "611386",
-        "name": "Ludek Madle",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598455"
-    },
-    {
-      "id": "13542764",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "688920",
-        "name": "Michael Sedlacek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "688067",
-        "name": "Tadeas Zika",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598459"
-    },
-    {
-      "id": "13543277",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "684569",
-        "name": "Mateusz Rutkowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "319111",
-        "name": "Krzysztof Kapik",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205597718"
-    },
-    {
-      "id": "13543315",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1051988",
-        "name": "Julius Didi",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "357334",
-        "name": "Rotislav Hasmanda",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "o_away": {
-        "id": "361075",
-        "name": "Rostislav Hasmanda",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205598454"
-    },
-    {
-      "id": "13543357",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "929214",
-        "name": "Dmitro Parhomenko",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "548705",
-        "name": "Jiri Plachy",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205598456"
-    },
-    {
-      "id": "13543408",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1290286",
-        "name": "Alfred Rinka",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "683469",
-        "name": "Richard Skacelik",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598458"
-    },
-    {
-      "id": "13544858",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "701793",
-        "name": "Serhii Maliuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "695723",
-        "name": "Dmytro Prylepa",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613131"
-    },
-    {
-      "id": "13545060",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1349276",
-        "name": "Pavlo Bohdan",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1126413",
-        "name": "Stanislav Kuzko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613130"
-    },
-    {
-      "id": "13545121",
-      "sport_id": "92",
-      "time": "1796295600",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "383874",
-        "name": "Artur Akopyan",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1124594",
-        "name": "Patrik Muller",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613128"
-    },
-    {
-      "id": "13544902",
-      "sport_id": "92",
-      "time": "1796295900",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "378073",
-        "name": "Ihor Emets",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "326136",
-        "name": "Serhii Solomko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613125"
-    },
-    {
-      "id": "13545001",
-      "sport_id": "92",
-      "time": "1796295900",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "330283",
-        "name": "Yaroslav Vorsuliak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "836252",
-        "name": "Oleksandr Pohonov",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613127"
-    },
-    {
-      "id": "13545697",
-      "sport_id": "92",
-      "time": "1796295900",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "746315",
-        "name": "Pavel Chvatal",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "854327",
-        "name": "Jan Ruzicka",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205618899"
-    },
-    {
-      "id": "13545690",
-      "sport_id": "92",
-      "time": "1796296200",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "382601",
-        "name": "Michal Raska",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "696883",
-        "name": "Lukas Kantor",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205618628"
-    },
-    {
-      "id": "13546694",
-      "sport_id": "92",
-      "time": "1796296200",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "1350801",
-        "name": "Arkadiusz Krolak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1140286",
-        "name": "Pawel Slosarczyk",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": "13544883",
-      "sport_id": "92",
-      "time": "1796296500",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "942464",
-        "name": "Martin Vorel",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1051995",
-        "name": "Adam Dvoracek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613123"
-    },
-    {
-      "id": "13545711",
-      "sport_id": "92",
-      "time": "1796296500",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "684566",
-        "name": "Jan Skvrna",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "1234583",
-        "name": "Lukas Slavik",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205618697"
-    },
-    {
-      "id": "13545685",
-      "sport_id": "92",
-      "time": "1796296800",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "772261",
-        "name": "Frantisek Dvorak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "783169",
-        "name": "Ondrej Knazik",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205619732"
-    },
-    {
-      "id": "13545759",
-      "sport_id": "92",
-      "time": "1796296800",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "328525",
-        "name": "Sergii Skhabitskiy",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "384386",
-        "name": "Oleksandr Osadchyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613122"
-    },
-    {
-      "id": "13543169",
-      "sport_id": "92",
-      "time": "1796297100",
-      "time_status": "0",
-      "league": {
-        "id": "29128",
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": "318305",
-        "name": "Maksymilian Miastowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "314356",
-        "name": "Jakub Kuzmicz",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205597719"
-    },
-    {
-      "id": "13542729",
-      "sport_id": "92",
-      "time": "1796297400",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1157767",
-        "name": "Jan Szotkowski",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "686798",
-        "name": "Ondrej Paril",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598464"
-    },
-    {
-      "id": "13542771",
-      "sport_id": "92",
-      "time": "1796297400",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1226331",
-        "name": "Tomas Kulhanek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "891882",
-        "name": "Jaroslav Bresky",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205598462"
-    },
-    {
-      "id": "13542844",
-      "sport_id": "92",
-      "time": "1796297400",
-      "time_status": "0",
-      "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1007725",
-        "name": "Jiri Grohsgott",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "606056",
-        "name": "Vaclav Hruska Sr",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "o_away": {
-        "id": "730632",
-        "name": "Vaclav Hruska Snr",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205598461"
-    },
     {
       "id": "13543455",
       "sport_id": "92",
@@ -2033,111 +28,35 @@
         "image_id": 0,
         "cc": "cz"
       },
-      "ss": null,
+      "ss": "2-3",
       "bet365_id": "205598460"
     },
     {
-      "id": "13543512",
+      "id": "13547757",
       "sport_id": "92",
       "time": "1796297400",
       "time_status": "0",
       "league": {
-        "id": "22742",
-        "name": "Czech Liga Pro",
-        "cc": "cz"
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
       },
       "home": {
-        "id": "1200080",
-        "name": "Petr Danko",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "798449",
-        "name": "Marek Blejchar",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": "3-0",
-      "bet365_id": "205598463"
-    },
-    {
-      "id": "13545319",
-      "sport_id": "92",
-      "time": "1796297400",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "695585",
-        "name": "Oleksandr Ziakun",
+        "id": "820666",
+        "name": "Milosz Kukawka",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "695584",
-        "name": "Serhii Miroshnychenko",
+        "id": "747674",
+        "name": "Adam Linek",
         "image_id": 0,
         "cc": null
       },
-      "ss": null,
-      "bet365_id": "205613121"
+      "ss": null
     },
     {
-      "id": "13545469",
-      "sport_id": "92",
-      "time": "1796297400",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1095923",
-        "name": "Oleh Miklukha",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "324012",
-        "name": "Dmytro Kunchurov",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613120"
-    },
-    {
-      "id": "13545599",
-      "sport_id": "92",
-      "time": "1796297400",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1193243",
-        "name": "Miroslav Cervenka",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1124594",
-        "name": "Patrik Muller",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613119"
-    },
-    {
-      "id": "13543269",
+      "id": "13547921",
       "sport_id": "92",
       "time": "1796297700",
       "time_status": "0",
@@ -2147,194 +66,42 @@
         "cc": null
       },
       "home": {
-        "id": "1013489",
-        "name": "Mateusz Sikon",
+        "id": "707970",
+        "name": "Blazej Warpas",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1184245",
-        "name": "Wojciech Urban",
+        "id": "970800",
+        "name": "Dawid Pelczar",
         "image_id": 0,
         "cc": null
       },
-      "ss": null,
-      "bet365_id": "205597704"
+      "ss": null
     },
     {
-      "id": "13545359",
-      "sport_id": "92",
-      "time": "1796297700",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "382358",
-        "name": "Bohdan Chaikovskyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1251056",
-        "name": "Ihor Sukovatyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613118"
-    },
-    {
-      "id": "13545377",
-      "sport_id": "92",
-      "time": "1796297700",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "391979",
-        "name": "Oleh Volynets",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "373711",
-        "name": "Anatolii Kovalenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613117"
-    },
-    {
-      "id": "13545705",
-      "sport_id": "92",
-      "time": "1796297700",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "691048",
-        "name": "Tomas Nevrtal",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "720051",
-        "name": "Jan Lovl",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205618900"
-    },
-    {
-      "id": "13545344",
+      "id": "13547930",
       "sport_id": "92",
       "time": "1796298000",
       "time_status": "0",
       "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
       },
       "home": {
-        "id": "729918",
-        "name": "Daniil Habrelyan",
+        "id": "721533",
+        "name": "Marcin Kowalczyk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1322721",
-        "name": "Artem Zozulia",
+        "id": "681303",
+        "name": "Jakub Nowak",
         "image_id": 0,
         "cc": null
       },
-      "ss": null,
-      "bet365_id": "205613116"
-    },
-    {
-      "id": "13545758",
-      "sport_id": "92",
-      "time": "1796298000",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "619647",
-        "name": "Jan Krupnik",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": "696883",
-        "name": "Lukas Kantor",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": "205618629"
-    },
-    {
-      "id": "13545294",
-      "sport_id": "92",
-      "time": "1796298300",
-      "time_status": "0",
-      "league": {
-        "id": "22307",
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1122807",
-        "name": "Josef Hanacek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "700529",
-        "name": "Marian Melisek",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205613115"
-    },
-    {
-      "id": "13545674",
-      "sport_id": "92",
-      "time": "1796298300",
-      "time_status": "0",
-      "league": {
-        "id": "29097",
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": "1024924",
-        "name": "Dominik Pawlik",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": "1234583",
-        "name": "Lukas Slavik",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": "205618698"
+      "ss": null
     },
     {
       "id": "13543265",
@@ -2416,6 +183,31 @@
       },
       "ss": null,
       "bet365_id": "205619733"
+    },
+    {
+      "id": "13547925",
+      "sport_id": "92",
+      "time": "1796298600",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1085777",
+        "name": "Pavlo Shulhachyk",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1107437",
+        "name": "Mykola Pohorilyi",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205653502"
     },
     {
       "id": "13545713",
@@ -2694,6 +486,31 @@
         "image_id": 0,
         "cc": null
       },
+      "ss": null,
+      "bet365_id": "205597705"
+    },
+    {
+      "id": "13547873",
+      "sport_id": "92",
+      "time": "1796299200",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "801857",
+        "name": "Kacper Slawinski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "898479",
+        "name": "Bartlomiej Mrugala",
+        "image_id": 0,
+        "cc": null
+      },
       "ss": null
     },
     {
@@ -2770,6 +587,30 @@
       },
       "ss": null,
       "bet365_id": "205618901"
+    },
+    {
+      "id": "13547913",
+      "sport_id": "92",
+      "time": "1796299500",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "932291",
+        "name": "Kacper Adamus",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1232219",
+        "name": "Oliwier Sokolowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null
     },
     {
       "id": "13545492",
@@ -3480,7 +1321,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597707"
     },
     {
       "id": "13545357",
@@ -4415,7 +2257,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597709"
     },
     {
       "id": "13545446",
@@ -4695,7 +2538,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597710"
     },
     {
       "id": "13545582",
@@ -4999,7 +2843,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597711"
     },
     {
       "id": "13545473",
@@ -5536,6 +3381,31 @@
       },
       "ss": null,
       "bet365_id": "205613040"
+    },
+    {
+      "id": "13547372",
+      "sport_id": "92",
+      "time": "1796310300",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "812636",
+        "name": "Tomas Krcil",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "731912",
+        "name": "Ondrej Pros",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644216"
     },
     {
       "id": "13543272",
@@ -6187,7 +4057,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597714"
     },
     {
       "id": "13547237",
@@ -6238,6 +4109,31 @@
       },
       "ss": null,
       "bet365_id": "205613027"
+    },
+    {
+      "id": "13547436",
+      "sport_id": "92",
+      "time": "1796312700",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "688557",
+        "name": "Jan Pribyl",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "1159074",
+        "name": "Laurent Lasota",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644112"
     },
     {
       "id": "13547304",
@@ -6386,7 +4282,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597730"
     },
     {
       "id": "13543463",
@@ -6516,7 +4413,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597746"
     },
     {
       "id": "13545477",
@@ -6681,6 +4579,31 @@
       "bet365_id": "205613019"
     },
     {
+      "id": "13547408",
+      "sport_id": "92",
+      "time": "1796313900",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "812636",
+        "name": "Tomas Krcil",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "922115",
+        "name": "Petr Pesout",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644218"
+    },
+    {
       "id": "13545398",
       "sport_id": "92",
       "time": "1796314200",
@@ -6805,6 +4728,31 @@
       "bet365_id": "205644113"
     },
     {
+      "id": "13547374",
+      "sport_id": "92",
+      "time": "1796314800",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "801952",
+        "name": "Frantisek Balcar",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "678101",
+        "name": "Miroslav Sochor",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205646440"
+    },
+    {
       "id": "13542931",
       "sport_id": "92",
       "time": "1796315100",
@@ -6826,7 +4774,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597731"
     },
     {
       "id": "13543120",
@@ -6874,7 +4823,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597747"
     },
     {
       "id": "13545479",
@@ -6925,6 +4875,31 @@
       },
       "ss": null,
       "bet365_id": "205613016"
+    },
+    {
+      "id": "13547363",
+      "sport_id": "92",
+      "time": "1796315100",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "375973",
+        "name": "Martin Stusek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "380031",
+        "name": "Tomas Vorisek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205646506"
     },
     {
       "id": "13543525",
@@ -7232,6 +5207,31 @@
       "bet365_id": "205613010"
     },
     {
+      "id": "13547382",
+      "sport_id": "92",
+      "time": "1796315700",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "731912",
+        "name": "Ondrej Pros",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "839330",
+        "name": "Milan Flesar",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644219"
+    },
+    {
       "id": "13545547",
       "sport_id": "92",
       "time": "1796316000",
@@ -7303,7 +5303,14 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "o_away": {
+        "id": "981770",
+        "name": "Bartek Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597748"
     },
     {
       "id": "13545605",
@@ -7401,7 +5408,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597733"
     },
     {
       "id": "13547313",
@@ -7609,148 +5617,148 @@
       "bet365_id": "205598521"
     },
     {
-      "id": 13543596,
-      "sport_id": 92,
-      "time": 1796317200,
-      "time_status": 0,
+      "id": "13543596",
+      "sport_id": "92",
+      "time": "1796317200",
+      "time_status": "0",
       "league": {
-        "id": 22742,
+        "id": "22742",
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": 683689,
+        "id": "683689",
         "name": "Martin Biolek",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": 1157767,
+        "id": "1157767",
         "name": "Jan Szotkowski",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": 205598525
+      "bet365_id": "205598525"
     },
     {
-      "id": 13543678,
-      "sport_id": 92,
-      "time": 1796317200,
-      "time_status": 0,
+      "id": "13543678",
+      "sport_id": "92",
+      "time": "1796317200",
+      "time_status": "0",
       "league": {
-        "id": 22742,
+        "id": "22742",
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": 994720,
+        "id": "994720",
         "name": "Viktor Vejvoda",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": 1037269,
+        "id": "1037269",
         "name": "Petr Saleny",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": 205598522
+      "bet365_id": "205598522"
     },
     {
-      "id": 13545449,
-      "sport_id": 92,
-      "time": 1796317200,
-      "time_status": 0,
+      "id": "13545449",
+      "sport_id": "92",
+      "time": "1796317200",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 872846,
+        "id": "872846",
         "name": "Myhailo Levytskii",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 329033,
+        "id": "329033",
         "name": "Serhii Ponomarenko",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205613003
+      "bet365_id": "205613003"
     },
     {
-      "id": 13545586,
-      "sport_id": 92,
-      "time": 1796317200,
-      "time_status": 0,
+      "id": "13545586",
+      "sport_id": "92",
+      "time": "1796317200",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 869510,
+        "id": "869510",
         "name": "Lukas Heinzl",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 423031,
+        "id": "423031",
         "name": "Stepan Rejent",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205613002
+      "bet365_id": "205613002"
     },
     {
-      "id": 13545613,
-      "sport_id": 92,
-      "time": 1796317200,
-      "time_status": 0,
+      "id": "13545613",
+      "sport_id": "92",
+      "time": "1796317200",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 701777,
+        "id": "701777",
         "name": "Serhii Chuhai",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 712999,
+        "id": "712999",
         "name": "Maksym Hubenko",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205613004
+      "bet365_id": "205613004"
     },
     {
-      "id": 13545870,
-      "sport_id": 92,
-      "time": 1796317200,
-      "time_status": 0,
+      "id": "13545870",
+      "sport_id": "92",
+      "time": "1796317200",
+      "time_status": "0",
       "league": {
-        "id": 29097,
+        "id": "29097",
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 750336,
+        "id": "750336",
         "name": "Krzysztof Zapala",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 273429,
+        "id": "273429",
         "name": "Adam Duch",
         "image_id": 0,
         "cc": null
@@ -7758,1091 +5766,1302 @@
       "ss": null
     },
     {
-      "id": 13544084,
-      "sport_id": 92,
-      "time": 1796317500,
-      "time_status": 0,
+      "id": "13544084",
+      "sport_id": "92",
+      "time": "1796317500",
+      "time_status": "0",
       "league": {
-        "id": 29128,
+        "id": "29128",
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": 1042549,
+        "id": "1042549",
         "name": "Filip Kujawa",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 678402,
+        "id": "678402",
         "name": "Arkadiusz Mugowski",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597749"
     },
     {
-      "id": 13545448,
-      "sport_id": 92,
-      "time": 1796317500,
-      "time_status": 0,
+      "id": "13545448",
+      "sport_id": "92",
+      "time": "1796317500",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 338060,
+        "id": "338060",
         "name": "Vadim Reva",
         "image_id": 0,
         "cc": null
       },
       "o_home": {
-        "id": 332343,
+        "id": "332343",
         "name": "Vadym Reva",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 329322,
+        "id": "329322",
         "name": "Hennadii Buianover",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205612999
+      "bet365_id": "205612999"
     },
     {
-      "id": 13545786,
-      "sport_id": 92,
-      "time": 1796317500,
-      "time_status": 0,
+      "id": "13545786",
+      "sport_id": "92",
+      "time": "1796317500",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 1264438,
+        "id": "1264438",
         "name": "Oleksii Rodin",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 1073796,
+        "id": "1073796",
         "name": "Andrii Regush",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205613000
+      "bet365_id": "205613000"
     },
     {
-      "id": 13547346,
-      "sport_id": 92,
-      "time": 1796317500,
-      "time_status": 0,
+      "id": "13547346",
+      "sport_id": "92",
+      "time": "1796317500",
+      "time_status": "0",
       "league": {
-        "id": 29097,
+        "id": "29097",
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 812636,
+        "id": "812636",
         "name": "Tomas Krcil",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": 839330,
+        "id": "839330",
         "name": "Milan Flesar",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": 205644220
+      "bet365_id": "205644220"
     },
     {
-      "id": 13545572,
-      "sport_id": 92,
-      "time": 1796317800,
-      "time_status": 0,
+      "id": "13545572",
+      "sport_id": "92",
+      "time": "1796317800",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 328901,
+        "id": "328901",
         "name": "Yevhenii Holoborodko",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 1322721,
+        "id": "1322721",
         "name": "Artem Zozulia",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205612998
+      "bet365_id": "205612998"
     },
     {
-      "id": 13547338,
-      "sport_id": 92,
-      "time": 1796317800,
-      "time_status": 0,
+      "id": "13547338",
+      "sport_id": "92",
+      "time": "1796317800",
+      "time_status": "0",
       "league": {
-        "id": 29097,
+        "id": "29097",
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 683474,
+        "id": "683474",
         "name": "Michal Moravec",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": 686548,
+        "id": "686548",
         "name": "Kamil Kleprlik",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": 205644001
+      "bet365_id": "205644001"
     },
     {
-      "id": 13547347,
-      "sport_id": 92,
-      "time": 1796318100,
-      "time_status": 0,
+      "id": "13547347",
+      "sport_id": "92",
+      "time": "1796318100",
+      "time_status": "0",
       "league": {
-        "id": 29097,
+        "id": "29097",
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 1159074,
+        "id": "1159074",
         "name": "Laurent Lasota",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": 1304883,
+        "id": "1304883",
         "name": "Adam Kanak",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205644115
+      "bet365_id": "205644115"
     },
     {
-      "id": 13547333,
-      "sport_id": 92,
-      "time": 1796318400,
-      "time_status": 0,
+      "id": "13547572",
+      "sport_id": "92",
+      "time": "1796318100",
+      "time_status": "0",
       "league": {
-        "id": 29097,
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 801952,
-        "name": "Frantisek Balcar",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 816200,
-        "name": "Jan Fiala",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205646442
-    },
-    {
-      "id": 13545463,
-      "sport_id": 92,
-      "time": 1796318700,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 1319162,
-        "name": "Artem Azarov",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 543434,
-        "name": "Volodymyr Hainiuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612996
-    },
-    {
-      "id": 13545507,
-      "sport_id": 92,
-      "time": 1796318700,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 613061,
-        "name": "Dmytro Ponomarenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 376785,
-        "name": "Ihor Kvak",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612997
-    },
-    {
-      "id": 13547341,
-      "sport_id": 92,
-      "time": 1796318700,
-      "time_status": 0,
-      "league": {
-        "id": 29097,
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 786779,
-        "name": "Tomas Flicek",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 375973,
-        "name": "Martin Stusek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205646508
-    },
-    {
-      "id": 13543499,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22742,
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 1309550,
-        "name": "Frantisek Nadymacek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": 688187,
-        "name": "Radim Urbaniec",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205598531
-    },
-    {
-      "id": 13543515,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22742,
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 686549,
-        "name": "Rostislav Niezgoda",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": 688067,
-        "name": "Tadeas Zika",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205598532
-    },
-    {
-      "id": 13543546,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22742,
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 561176,
-        "name": "Jiri Ruzicka",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": 608764,
-        "name": "Michal Jezek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205598530
-    },
-    {
-      "id": 13543592,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22742,
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 338610,
-        "name": "Pavel Gireth",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": 387783,
-        "name": "Tomas Postelt",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205598526
-    },
-    {
-      "id": 13543699,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22742,
-        "name": "Czech Liga Pro",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 341166,
-        "name": "Milan Klement",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": 1021272,
-        "name": "Matej Nohejl",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205598528
-    },
-    {
-      "id": 13545480,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 328771,
-        "name": "Volodymir Maksuta",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_home": {
-        "id": 339151,
-        "name": "Volodymyr Maksiuta",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 347199,
-        "name": "Andrii Derevianko",
-        "image_id": 0,
-        "cc": "ua"
-      },
-      "ss": null,
-      "bet365_id": 205612993
-    },
-    {
-      "id": 13545555,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 580656,
-        "name": "Maksym Baday",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_home": {
-        "id": 580654,
-        "name": "Maksym Badai",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1063036,
-        "name": "Artem Kasyanov",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612995
-    },
-    {
-      "id": 13545784,
-      "sport_id": 92,
-      "time": 1796319000,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 868973,
-        "name": "Serhii Balabei",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 657878,
-        "name": "Roman Horokh",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612994
-    },
-    {
-      "id": 13545493,
-      "sport_id": 92,
-      "time": 1796319300,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 329116,
-        "name": "Ruslan Novak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 379535,
-        "name": "Yurii Parahailo",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612992
-    },
-    {
-      "id": 13545650,
-      "sport_id": 92,
-      "time": 1796319300,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 586229,
-        "name": "Ruslan Serhyenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1082715,
-        "name": "Volodymyr Kruglyak",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612991
-    },
-    {
-      "id": 13547318,
-      "sport_id": 92,
-      "time": 1796319300,
-      "time_status": 0,
-      "league": {
-        "id": 29097,
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 922115,
-        "name": "Petr Pesout",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "away": {
-        "id": 731912,
-        "name": "Ondrej Pros",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205644221
-    },
-    {
-      "id": 13545876,
-      "sport_id": 92,
-      "time": 1796319600,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 729918,
-        "name": "Daniil Habrelyan",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 326436,
-        "name": "Vadym Ishchuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612990
-    },
-    {
-      "id": 13544210,
-      "sport_id": 92,
-      "time": 1796320500,
-      "time_status": 0,
-      "league": {
-        "id": 29128,
+        "id": "29128",
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": 968152,
-        "name": "Karol Sulkowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 815950,
-        "name": "Rafal Stapor",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": 13544238,
-      "sport_id": 92,
-      "time": 1796320500,
-      "time_status": 0,
-      "league": {
-        "id": 29128,
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": 677428,
-        "name": "Miroslaw Lewczuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 934089,
-        "name": "Zbigniew Nocun",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": 13545506,
-      "sport_id": 92,
-      "time": 1796320500,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 377084,
-        "name": "Serhii Prus",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1314822,
-        "name": "Mykhailo Dunas",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612989
-    },
-    {
-      "id": 13545515,
-      "sport_id": 92,
-      "time": 1796320500,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 571392,
-        "name": "Valentyn Chumak",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1320925,
-        "name": "Denys Boltenkov",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612988
-    },
-    {
-      "id": 13547328,
-      "sport_id": 92,
-      "time": 1796320500,
-      "time_status": 0,
-      "league": {
-        "id": 29097,
-        "name": "TT Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 729974,
-        "name": "Ondrej Kadavy",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 375973,
-        "name": "Martin Stusek",
-        "image_id": 0,
-        "cc": "cz"
-      },
-      "ss": null,
-      "bet365_id": 205646509
-    },
-    {
-      "id": 13545433,
-      "sport_id": 92,
-      "time": 1796320800,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 911029,
-        "name": "Evhenii Hrytsenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1047790,
-        "name": "Volodymyr Savoliuk",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612987
-    },
-    {
-      "id": 13545664,
-      "sport_id": 92,
-      "time": 1796321100,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 332342,
-        "name": "Valerii Lukianevych",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 338060,
-        "name": "Vadim Reva",
-        "image_id": 0,
-        "cc": null
-      },
-      "o_away": {
-        "id": 332343,
-        "name": "Vadym Reva",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612986
-    },
-    {
-      "id": 13545527,
-      "sport_id": 92,
-      "time": 1796321400,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 327239,
-        "name": "Ivan Efimenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1322721,
-        "name": "Artem Zozulia",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612985
-    },
-    {
-      "id": 13545568,
-      "sport_id": 92,
-      "time": 1796321700,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 387084,
-        "name": "Petr Provaznik",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1057307,
-        "name": "Filip Kubos",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612984
-    },
-    {
-      "id": 13544083,
-      "sport_id": 92,
-      "time": 1796322000,
-      "time_status": 0,
-      "league": {
-        "id": 29128,
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": 678402,
-        "name": "Arkadiusz Mugowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 762910,
-        "name": "Kamil Rudomina",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": 13545440,
-      "sport_id": 92,
-      "time": 1796322300,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 377319,
-        "name": "Vsevolod Kheresko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 770523,
-        "name": "Serhii Kryvoshyi",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612983
-    },
-    {
-      "id": 13545482,
-      "sport_id": 92,
-      "time": 1796322300,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 347643,
-        "name": "Vitalii Sydorenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1048384,
-        "name": "Viktor Sharpai",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612982
-    },
-    {
-      "id": 13545532,
-      "sport_id": 92,
-      "time": 1796322600,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 808530,
-        "name": "Ladislav Hendrych",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 633095,
-        "name": "Ladislav Tuma",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612981
-    },
-    {
-      "id": 13545470,
-      "sport_id": 92,
-      "time": 1796322900,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 586229,
-        "name": "Ruslan Serhyenko",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 1292313,
-        "name": "Maksym Karelov",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612979
-    },
-    {
-      "id": 13544209,
-      "sport_id": 92,
-      "time": 1796323200,
-      "time_status": 0,
-      "league": {
-        "id": 29128,
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": 1042549,
-        "name": "Filip Kujawa",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 968152,
-        "name": "Karol Sulkowski",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null
-    },
-    {
-      "id": 13545486,
-      "sport_id": 92,
-      "time": 1796323200,
-      "time_status": 0,
-      "league": {
-        "id": 22307,
-        "name": "Setka Cup",
-        "cc": "cz"
-      },
-      "home": {
-        "id": 887745,
-        "name": "Maksym Tiutiunnyk",
-        "image_id": 0,
-        "cc": null
-      },
-      "away": {
-        "id": 328901,
-        "name": "Yevhenii Holoborodko",
-        "image_id": 0,
-        "cc": null
-      },
-      "ss": null,
-      "bet365_id": 205612978
-    },
-    {
-      "id": 13544237,
-      "sport_id": 92,
-      "time": 1796323500,
-      "time_status": 0,
-      "league": {
-        "id": 29128,
-        "name": "TT Elite Series",
-        "cc": null
-      },
-      "home": {
-        "id": 805944,
+        "id": "805944",
         "name": "Marian Brunner",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 677428,
+        "id": "821044",
+        "name": "Arkadiusz Skupinski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597734"
+    },
+    {
+      "id": "13547333",
+      "sport_id": "92",
+      "time": "1796318400",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "801952",
+        "name": "Frantisek Balcar",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "816200",
+        "name": "Jan Fiala",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205646442"
+    },
+    {
+      "id": "13545463",
+      "sport_id": "92",
+      "time": "1796318700",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1319162",
+        "name": "Artem Azarov",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "543434",
+        "name": "Volodymyr Hainiuk",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612996"
+    },
+    {
+      "id": "13545507",
+      "sport_id": "92",
+      "time": "1796318700",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "613061",
+        "name": "Dmytro Ponomarenko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "376785",
+        "name": "Ihor Kvak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612997"
+    },
+    {
+      "id": "13547341",
+      "sport_id": "92",
+      "time": "1796318700",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "786779",
+        "name": "Tomas Flicek",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "375973",
+        "name": "Martin Stusek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205646508"
+    },
+    {
+      "id": "13543499",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1309550",
+        "name": "Frantisek Nadymacek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "688187",
+        "name": "Radim Urbaniec",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205598531"
+    },
+    {
+      "id": "13543515",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "686549",
+        "name": "Rostislav Niezgoda",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "688067",
+        "name": "Tadeas Zika",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205598532"
+    },
+    {
+      "id": "13543546",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "561176",
+        "name": "Jiri Ruzicka",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "608764",
+        "name": "Michal Jezek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205598530"
+    },
+    {
+      "id": "13543592",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "338610",
+        "name": "Pavel Gireth",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "387783",
+        "name": "Tomas Postelt",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205598526"
+    },
+    {
+      "id": "13543699",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22742",
+        "name": "Czech Liga Pro",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "341166",
+        "name": "Milan Klement",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "1021272",
+        "name": "Matej Nohejl",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205598528"
+    },
+    {
+      "id": "13545480",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "328771",
+        "name": "Volodymir Maksuta",
+        "image_id": 0,
+        "cc": null
+      },
+      "o_home": {
+        "id": "339151",
+        "name": "Volodymyr Maksiuta",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "347199",
+        "name": "Andrii Derevianko",
+        "image_id": 0,
+        "cc": "ua"
+      },
+      "ss": null,
+      "bet365_id": "205612993"
+    },
+    {
+      "id": "13545555",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "580656",
+        "name": "Maksym Baday",
+        "image_id": 0,
+        "cc": null
+      },
+      "o_home": {
+        "id": "580654",
+        "name": "Maksym Badai",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1063036",
+        "name": "Artem Kasyanov",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612995"
+    },
+    {
+      "id": "13545784",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "868973",
+        "name": "Serhii Balabei",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "657878",
+        "name": "Roman Horokh",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612994"
+    },
+    {
+      "id": "13547681",
+      "sport_id": "92",
+      "time": "1796319000",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "1234874",
+        "name": "Bartosz Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "o_home": {
+        "id": "981770",
+        "name": "Bartek Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "762910",
+        "name": "Kamil Rudomina",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597750"
+    },
+    {
+      "id": "13545493",
+      "sport_id": "92",
+      "time": "1796319300",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "329116",
+        "name": "Ruslan Novak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "379535",
+        "name": "Yurii Parahailo",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612992"
+    },
+    {
+      "id": "13545650",
+      "sport_id": "92",
+      "time": "1796319300",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "586229",
+        "name": "Ruslan Serhyenko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1082715",
+        "name": "Volodymyr Kruglyak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612991"
+    },
+    {
+      "id": "13547318",
+      "sport_id": "92",
+      "time": "1796319300",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "922115",
+        "name": "Petr Pesout",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "731912",
+        "name": "Ondrej Pros",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644221"
+    },
+    {
+      "id": "13547551",
+      "sport_id": "92",
+      "time": "1796319300",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "1342661",
+        "name": "Krzysztof Bladziak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1051287",
+        "name": "Artur Kubiak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597735"
+    },
+    {
+      "id": "13545876",
+      "sport_id": "92",
+      "time": "1796319600",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "729918",
+        "name": "Daniil Habrelyan",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "326436",
+        "name": "Vadym Ishchuk",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612990"
+    },
+    {
+      "id": "13547463",
+      "sport_id": "92",
+      "time": "1796320200",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "678101",
+        "name": "Miroslav Sochor",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "629518",
+        "name": "Ondrej Fiklik",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205646443"
+    },
+    {
+      "id": "13544210",
+      "sport_id": "92",
+      "time": "1796320500",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "968152",
+        "name": "Karol Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "815950",
+        "name": "Rafal Stapor",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597751"
+    },
+    {
+      "id": "13544238",
+      "sport_id": "92",
+      "time": "1796320500",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "677428",
         "name": "Miroslaw Lewczuk",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "934089",
+        "name": "Zbigniew Nocun",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597736"
+    },
+    {
+      "id": "13545506",
+      "sport_id": "92",
+      "time": "1796320500",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "377084",
+        "name": "Serhii Prus",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1314822",
+        "name": "Mykhailo Dunas",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612989"
+    },
+    {
+      "id": "13545515",
+      "sport_id": "92",
+      "time": "1796320500",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "571392",
+        "name": "Valentyn Chumak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1320925",
+        "name": "Denys Boltenkov",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612988"
+    },
+    {
+      "id": "13547328",
+      "sport_id": "92",
+      "time": "1796320500",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "729974",
+        "name": "Ondrej Kadavy",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "375973",
+        "name": "Martin Stusek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205646509"
+    },
+    {
+      "id": "13545433",
+      "sport_id": "92",
+      "time": "1796320800",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "911029",
+        "name": "Evhenii Hrytsenko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1047790",
+        "name": "Volodymyr Savoliuk",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612987"
+    },
+    {
+      "id": "13545664",
+      "sport_id": "92",
+      "time": "1796321100",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "332342",
+        "name": "Valerii Lukianevych",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "338060",
+        "name": "Vadim Reva",
+        "image_id": 0,
+        "cc": null
+      },
+      "o_away": {
+        "id": "332343",
+        "name": "Vadym Reva",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612986"
+    },
+    {
+      "id": "13545527",
+      "sport_id": "92",
+      "time": "1796321400",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "327239",
+        "name": "Ivan Efimenko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1322721",
+        "name": "Artem Zozulia",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612985"
+    },
+    {
+      "id": "13545568",
+      "sport_id": "92",
+      "time": "1796321700",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "387084",
+        "name": "Petr Provaznik",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1057307",
+        "name": "Filip Kubos",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612984"
+    },
+    {
+      "id": "13544083",
+      "sport_id": "92",
+      "time": "1796322000",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "678402",
+        "name": "Arkadiusz Mugowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "762910",
+        "name": "Kamil Rudomina",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597752"
+    },
+    {
+      "id": "13547614",
+      "sport_id": "92",
+      "time": "1796322000",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "821044",
+        "name": "Arkadiusz Skupinski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1051287",
+        "name": "Artur Kubiak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597737"
+    },
+    {
+      "id": "13545440",
+      "sport_id": "92",
+      "time": "1796322300",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "377319",
+        "name": "Vsevolod Kheresko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "770523",
+        "name": "Serhii Kryvoshyi",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612983"
+    },
+    {
+      "id": "13545482",
+      "sport_id": "92",
+      "time": "1796322300",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "347643",
+        "name": "Vitalii Sydorenko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1048384",
+        "name": "Viktor Sharpai",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612982"
+    },
+    {
+      "id": "13547368",
+      "sport_id": "92",
+      "time": "1796322300",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "380031",
+        "name": "Tomas Vorisek",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "786779",
+        "name": "Tomas Flicek",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205646510"
+    },
+    {
+      "id": "13545532",
+      "sport_id": "92",
+      "time": "1796322600",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "808530",
+        "name": "Ladislav Hendrych",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "633095",
+        "name": "Ladislav Tuma",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612981"
+    },
+    {
+      "id": "13547843",
+      "sport_id": "92",
+      "time": "1796322600",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "1339190",
+        "name": "Dominik Bartosik",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "980063",
+        "name": "Jakub Skorupa",
         "image_id": 0,
         "cc": null
       },
       "ss": null
     },
     {
-      "id": 13545466,
-      "sport_id": 92,
-      "time": 1796323500,
-      "time_status": 0,
+      "id": "13545470",
+      "sport_id": "92",
+      "time": "1796322900",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 682942,
+        "id": "586229",
+        "name": "Ruslan Serhyenko",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1292313",
+        "name": "Maksym Karelov",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612979"
+    },
+    {
+      "id": "13544209",
+      "sport_id": "92",
+      "time": "1796323200",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "1042549",
+        "name": "Filip Kujawa",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "968152",
+        "name": "Karol Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597753"
+    },
+    {
+      "id": "13545486",
+      "sport_id": "92",
+      "time": "1796323200",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "887745",
+        "name": "Maksym Tiutiunnyk",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "328901",
+        "name": "Yevhenii Holoborodko",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205612978"
+    },
+    {
+      "id": "13547364",
+      "sport_id": "92",
+      "time": "1796323200",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1145769",
+        "name": "Jaroslav Baca",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "945080",
+        "name": "Antonin Baros",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644279"
+    },
+    {
+      "id": "13544237",
+      "sport_id": "92",
+      "time": "1796323500",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "805944",
+        "name": "Marian Brunner",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "677428",
+        "name": "Miroslaw Lewczuk",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597738"
+    },
+    {
+      "id": "13545466",
+      "sport_id": "92",
+      "time": "1796323500",
+      "time_status": "0",
+      "league": {
+        "id": "22307",
+        "name": "Setka Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "682942",
         "name": "Marek Cizek",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 1098967,
+        "id": "1098967",
         "name": "Zdenek Kuksa",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205612977
+      "bet365_id": "205612977"
     },
     {
-      "id": 13547319,
-      "sport_id": 92,
-      "time": 1796323500,
-      "time_status": 0,
+      "id": "13547319",
+      "sport_id": "92",
+      "time": "1796323500",
+      "time_status": "0",
       "league": {
-        "id": 29097,
+        "id": "29097",
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 619656,
+        "id": "619656",
         "name": "Daniel Vitasek",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 1227065,
+        "id": "1227065",
         "name": "Ales Cizek",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205647190
+      "bet365_id": "205647190"
     },
     {
-      "id": 13543484,
-      "sport_id": 92,
-      "time": 1796324100,
-      "time_status": 0,
+      "id": "13543484",
+      "sport_id": "92",
+      "time": "1796324100",
+      "time_status": "0",
       "league": {
-        "id": 29128,
+        "id": "29128",
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": 1125129,
+        "id": "1125129",
         "name": "Michal Machelski",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 312270,
+        "id": "312270",
         "name": "Adrian Panczyk",
         "image_id": 0,
         "cc": null
@@ -8850,29 +7069,29 @@
       "ss": null
     },
     {
-      "id": 13545587,
-      "sport_id": 92,
-      "time": 1796324100,
-      "time_status": 0,
+      "id": "13545587",
+      "sport_id": "92",
+      "time": "1796324100",
+      "time_status": "0",
       "league": {
-        "id": 22307,
+        "id": "22307",
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": 1319162,
+        "id": "1319162",
         "name": "Artem Azarov",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": 571392,
+        "id": "571392",
         "name": "Valentyn Chumak",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": 205612975
+      "bet365_id": "205612975"
     },
     {
       "id": "13545649",
@@ -9102,13 +7321,20 @@
         "image_id": 0,
         "cc": null
       },
+      "o_home": {
+        "id": "981770",
+        "name": "Bartek Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
       "away": {
         "id": "815950",
         "name": "Rafal Stapor",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597754"
     },
     {
       "id": "13545442",
@@ -9136,6 +7362,31 @@
       "bet365_id": "205612972"
     },
     {
+      "id": "13547379",
+      "sport_id": "92",
+      "time": "1796324700",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "711626",
+        "name": "Radim Pokorny",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "742757",
+        "name": "Jan Kabelka",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205646621"
+    },
+    {
       "id": "13547340",
       "sport_id": "92",
       "time": "1796325000",
@@ -9161,6 +7412,31 @@
       "bet365_id": "205644282"
     },
     {
+      "id": "13547553",
+      "sport_id": "92",
+      "time": "1796325000",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "1342661",
+        "name": "Krzysztof Bladziak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "934089",
+        "name": "Zbigniew Nocun",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597739"
+    },
+    {
       "id": "13545615",
       "sport_id": "92",
       "time": "1796325300",
@@ -9184,6 +7460,31 @@
       },
       "ss": null,
       "bet365_id": "205612971"
+    },
+    {
+      "id": "13547478",
+      "sport_id": "92",
+      "time": "1796325300",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "688579",
+        "name": "Tomas Fojtik",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "684704",
+        "name": "Michal Macurak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205647191"
     },
     {
       "id": "13547320",
@@ -9407,7 +7708,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597755"
     },
     {
       "id": "13544236",
@@ -9431,7 +7733,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597740"
     },
     {
       "id": "13545458",
@@ -9559,6 +7862,31 @@
       "bet365_id": "205612965"
     },
     {
+      "id": "13547367",
+      "sport_id": "92",
+      "time": "1796327100",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "619656",
+        "name": "Daniel Vitasek",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "684704",
+        "name": "Michal Macurak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205647192"
+    },
+    {
       "id": "13544207",
       "sport_id": "92",
       "time": "1796327400",
@@ -9580,7 +7908,14 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "o_away": {
+        "id": "981770",
+        "name": "Bartek Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597756"
     },
     {
       "id": "13547329",
@@ -9681,6 +8016,31 @@
       },
       "ss": null,
       "bet365_id": "205646898"
+    },
+    {
+      "id": "13547703",
+      "sport_id": "92",
+      "time": "1796327700",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "805944",
+        "name": "Marian Brunner",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1342661",
+        "name": "Krzysztof Bladziak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597741"
     },
     {
       "id": "13543477",
@@ -9920,6 +8280,31 @@
       "bet365_id": "205646623"
     },
     {
+      "id": "13547383",
+      "sport_id": "92",
+      "time": "1796328600",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "945080",
+        "name": "Antonin Baros",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "683688",
+        "name": "Marek Zaskodny",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644284"
+    },
+    {
       "id": "13544206",
       "sport_id": "92",
       "time": "1796328900",
@@ -9941,7 +8326,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597757"
     },
     {
       "id": "13545452",
@@ -9992,6 +8378,56 @@
       },
       "ss": null,
       "bet365_id": "205647193"
+    },
+    {
+      "id": "13547475",
+      "sport_id": "92",
+      "time": "1796329200",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "269207",
+        "name": "Petr Dvorak",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "380029",
+        "name": "David Bochnak",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205646736"
+    },
+    {
+      "id": "13547715",
+      "sport_id": "92",
+      "time": "1796329200",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "934089",
+        "name": "Zbigniew Nocun",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1051287",
+        "name": "Artur Kubiak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597742"
     },
     {
       "id": "13545447",
@@ -10243,6 +8679,31 @@
       "bet365_id": "205612956"
     },
     {
+      "id": "13547366",
+      "sport_id": "92",
+      "time": "1796330100",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "742757",
+        "name": "Jan Kabelka",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "away": {
+        "id": "832002",
+        "name": "Ladislav Vosyka",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205646624"
+    },
+    {
       "id": "13544081",
       "sport_id": "92",
       "time": "1796330400",
@@ -10264,7 +8725,64 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "o_away": {
+        "id": "981770",
+        "name": "Bartek Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597758"
+    },
+    {
+      "id": "13547390",
+      "sport_id": "92",
+      "time": "1796330400",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "1145769",
+        "name": "Jaroslav Baca",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "683688",
+        "name": "Marek Zaskodny",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205644286"
+    },
+    {
+      "id": "13547691",
+      "sport_id": "92",
+      "time": "1796330400",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "821044",
+        "name": "Arkadiusz Skupinski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1342661",
+        "name": "Krzysztof Bladziak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597743"
     },
     {
       "id": "13545598",
@@ -10290,6 +8808,31 @@
       },
       "ss": null,
       "bet365_id": "205612955"
+    },
+    {
+      "id": "13547381",
+      "sport_id": "92",
+      "time": "1796330700",
+      "time_status": "0",
+      "league": {
+        "id": "29097",
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": "619656",
+        "name": "Daniel Vitasek",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "688579",
+        "name": "Tomas Fojtik",
+        "image_id": 0,
+        "cc": "cz"
+      },
+      "ss": null,
+      "bet365_id": "205647194"
     },
     {
       "id": "13547345",
@@ -10367,583 +8910,660 @@
       "bet365_id": "205646900"
     },
     {
-      "id": "13543453",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13543453,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "387428",
+        "id": 387428,
         "name": "Daniel Tuma",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "1156769",
+        "id": 1156769,
         "name": "Petr Zmuda",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598558"
+      "bet365_id": 205598558
     },
     {
-      "id": "13543554",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13543554,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "1267151",
+        "id": 1267151,
         "name": "Tomas Kypr",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "724833",
+        "id": 724833,
         "name": "Zbynek Pagac",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598561"
+      "bet365_id": 205598561
     },
     {
-      "id": "13543610",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13543610,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "1157771",
+        "id": 1157771,
         "name": "Michal Chalupa",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "710014",
+        "id": 710014,
         "name": "Vitezslav Burdik",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598562"
+      "bet365_id": 205598562
     },
     {
-      "id": "13543626",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13543626,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "712558",
+        "id": 712558,
         "name": "Pavel Fojt",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "800199",
+        "id": 800199,
         "name": "Tomas Dousa",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598560"
+      "bet365_id": 205598560
     },
     {
-      "id": "13543708",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13543708,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "1021274",
+        "id": 1021274,
         "name": "Vaclav Nohejl 2005",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "1037269",
+        "id": 1037269,
         "name": "Petr Saleny",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598559"
+      "bet365_id": 205598559
     },
     {
-      "id": "13545626",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13545626,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "698747",
+        "id": 698747,
         "name": "Ondrej Karpisek",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "633095",
+        "id": 633095,
         "name": "Ladislav Tuma",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612953"
+      "bet365_id": 205612953
     },
     {
-      "id": "13545642",
-      "sport_id": "92",
-      "time": "1796331600",
-      "time_status": "0",
+      "id": 13545642,
+      "sport_id": 92,
+      "time": 1796331600,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "376783",
+        "id": 376783,
         "name": "Serhii Rak",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "341535",
+        "id": 341535,
         "name": "Denys Shcherbak",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612952"
+      "bet365_id": 205612952
     },
     {
-      "id": "13544234",
-      "sport_id": "92",
-      "time": "1796331900",
-      "time_status": "0",
+      "id": 13544234,
+      "sport_id": 92,
+      "time": 1796331900,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "677428",
+        "id": 677428,
         "name": "Miroslaw Lewczuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1051287",
+        "id": 1051287,
         "name": "Artur Kubiak",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": 205597744
     },
     {
-      "id": "13547348",
-      "sport_id": "92",
-      "time": "1796331900",
-      "time_status": "0",
+      "id": 13547348,
+      "sport_id": 92,
+      "time": 1796331900,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "711626",
+        "id": 711626,
         "name": "Radim Pokorny",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "832002",
+        "id": 832002,
         "name": "Ladislav Vosyka",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205646626"
+      "bet365_id": 205646626
     },
     {
-      "id": "13547309",
-      "sport_id": "92",
-      "time": "1796332200",
-      "time_status": "0",
+      "id": 13547582,
+      "sport_id": 92,
+      "time": 1796331900,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29128,
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": 968152,
+        "name": "Karol Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": 762910,
+        "name": "Kamil Rudomina",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": 205597759
+    },
+    {
+      "id": 13547309,
+      "sport_id": 92,
+      "time": 1796332200,
+      "time_status": 0,
+      "league": {
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "1025232",
+        "id": 1025232,
         "name": "Jan Gembala",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "945080",
+        "id": 945080,
         "name": "Antonin Baros",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205644287"
+      "bet365_id": 205644287
     },
     {
-      "id": "13545718",
-      "sport_id": "92",
-      "time": "1796332500",
-      "time_status": "0",
+      "id": 13545718,
+      "sport_id": 92,
+      "time": 1796332500,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "335666",
+        "id": 335666,
         "name": "Vasily Verbyany",
         "image_id": 0,
         "cc": null
       },
       "o_home": {
-        "id": "328847",
+        "id": 328847,
         "name": "Vasyl Verbianyi",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "184225",
+        "id": 184225,
         "name": "Bohdan Kohut",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612951"
+      "bet365_id": 205612951
     },
     {
-      "id": "13547308",
-      "sport_id": "92",
-      "time": "1796332800",
-      "time_status": "0",
+      "id": 13547389,
+      "sport_id": 92,
+      "time": 1796332500,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "269207",
+        "id": 684704,
+        "name": "Michal Macurak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": 1227065,
+        "name": "Ales Cizek",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": 205647196
+    },
+    {
+      "id": 13547308,
+      "sport_id": 92,
+      "time": 1796332800,
+      "time_status": 0,
+      "league": {
+        "id": 29097,
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": 269207,
         "name": "Petr Dvorak",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "514114",
+        "id": 514114,
         "name": "Petr Vanek",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205646738"
+      "bet365_id": 205646738
     },
     {
-      "id": "13545729",
-      "sport_id": "92",
-      "time": "1796333100",
-      "time_status": "0",
+      "id": 13545729,
+      "sport_id": 92,
+      "time": 1796333100,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "543434",
+        "id": 543434,
         "name": "Volodymyr Hainiuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1320925",
+        "id": 1320925,
         "name": "Denys Boltenkov",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612950"
+      "bet365_id": 205612950
     },
     {
-      "id": "13547330",
-      "sport_id": "92",
-      "time": "1796333100",
-      "time_status": "0",
+      "id": 13547330,
+      "sport_id": 92,
+      "time": 1796333100,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "823582",
+        "id": 823582,
         "name": "Lukas Vich",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "684030",
+        "id": 684030,
         "name": "Zbynek Vyskocil",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205646901"
+      "bet365_id": 205646901
     },
     {
-      "id": "13543467",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13543467,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "339048",
+        "id": 339048,
         "name": "Karel Brozhik",
         "image_id": 0,
         "cc": "cz"
       },
       "o_home": {
-        "id": "340349",
+        "id": 340349,
         "name": "Karel Brozik",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1090473",
+        "id": 1090473,
         "name": "Karel Schopf",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598563"
+      "bet365_id": 205598563
     },
     {
-      "id": "13543486",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13543486,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "686547",
+        "id": 686547,
         "name": "Sebastian Kasnik",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "994720",
+        "id": 994720,
         "name": "Viktor Vejvoda",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598564"
+      "bet365_id": 205598564
     },
     {
-      "id": "13543566",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13543566,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "1160411",
+        "id": 1160411,
         "name": "Adrian Walek",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "1234872",
+        "id": 1234872,
         "name": "Daniel Unzeitig",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598568"
+      "bet365_id": 205598568
     },
     {
-      "id": "13543718",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13543718,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "688187",
+        "id": 688187,
         "name": "Radim Urbaniec",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "1168056",
+        "id": 1168056,
         "name": "Michal Bazalka",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598572"
+      "bet365_id": 205598572
     },
     {
-      "id": "13543774",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13543774,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "1099292",
+        "id": 1099292,
         "name": "Jiri Dedek",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "928236",
+        "id": 928236,
         "name": "Yurii Holovatiuk",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598566"
+      "bet365_id": 205598566
     },
     {
-      "id": "13544205",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13544205,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "1042549",
+        "id": 1042549,
         "name": "Filip Kujawa",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "815950",
+        "id": 815950,
         "name": "Rafal Stapor",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": 205597760
     },
     {
-      "id": "13545580",
-      "sport_id": "92",
-      "time": "1796333400",
-      "time_status": "0",
+      "id": 13545580,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "327885",
+        "id": 327885,
         "name": "Ivan Kozachuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "353392",
+        "id": 353392,
         "name": "Andrii Zeniuk",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612949"
+      "bet365_id": 205612949
     },
     {
-      "id": "13547337",
-      "sport_id": "92",
-      "time": "1796333700",
-      "time_status": "0",
+      "id": 13547683,
+      "sport_id": 92,
+      "time": 1796333400,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29128,
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": 805944,
+        "name": "Marian Brunner",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": 934089,
+        "name": "Zbigniew Nocun",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": 205597745
+    },
+    {
+      "id": 13547337,
+      "sport_id": 92,
+      "time": 1796333700,
+      "time_status": 0,
+      "league": {
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "680906",
+        "id": 680906,
         "name": "Jan Vidourek",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "742757",
+        "id": 742757,
         "name": "Jan Kabelka",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205646628"
+      "bet365_id": 205646628
     },
     {
-      "id": "13544233",
-      "sport_id": "92",
-      "time": "1796334300",
-      "time_status": "0",
+      "id": 13544233,
+      "sport_id": 92,
+      "time": 1796334300,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "765369",
+        "id": 765369,
         "name": "Dariusz Molenda",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "312270",
+        "id": 312270,
         "name": "Adrian Panczyk",
         "image_id": 0,
         "cc": null
@@ -10951,393 +9571,472 @@
       "ss": null
     },
     {
-      "id": "13545561",
-      "sport_id": "92",
-      "time": "1796334300",
-      "time_status": "0",
+      "id": 13545561,
+      "sport_id": 92,
+      "time": 1796334300,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "348105",
+        "id": 348105,
         "name": "Dmytro Zeniuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "339155",
+        "id": 339155,
         "name": "Anton Molochko",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612948"
+      "bet365_id": 205612948
     },
     {
-      "id": "13547298",
-      "sport_id": "92",
-      "time": "1796334600",
-      "time_status": "0",
+      "id": 13547298,
+      "sport_id": 92,
+      "time": 1796334600,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "380029",
+        "id": 380029,
         "name": "David Bochnak",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "1010717",
+        "id": 1010717,
         "name": "Martin Cerny",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205646739"
+      "bet365_id": 205646739
     },
     {
-      "id": "13547321",
-      "sport_id": "92",
-      "time": "1796334900",
-      "time_status": "0",
+      "id": 13547321,
+      "sport_id": 92,
+      "time": 1796334900,
+      "time_status": 0,
       "league": {
-        "id": "29097",
+        "id": 29097,
         "name": "TT Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "685761",
+        "id": 685761,
         "name": "Zdenek Dusek",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "684030",
+        "id": 684030,
         "name": "Zbynek Vyskocil",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205646902"
+      "bet365_id": 205646902
     },
     {
-      "id": "13544204",
-      "sport_id": "92",
-      "time": "1796335200",
-      "time_status": "0",
+      "id": 13544204,
+      "sport_id": 92,
+      "time": 1796335200,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "762910",
+        "id": 762910,
         "name": "Kamil Rudomina",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1042549",
+        "id": 1042549,
         "name": "Filip Kujawa",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": 205597776
     },
     {
-      "id": "13545764",
-      "sport_id": "92",
-      "time": "1796335200",
-      "time_status": "0",
+      "id": 13545764,
+      "sport_id": 92,
+      "time": 1796335200,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "335667",
+        "id": 335667,
         "name": "Nazar Kovalchuk",
         "image_id": 0,
         "cc": "ua"
       },
       "o_home": {
-        "id": "329807",
+        "id": 329807,
         "name": "Nazarii Kovalchuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1244800",
+        "id": 1244800,
         "name": "Ivan Romaniak",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612947"
+      "bet365_id": 205612947
     },
     {
-      "id": "13545655",
-      "sport_id": "92",
-      "time": "1796335500",
-      "time_status": "0",
+      "id": 13547684,
+      "sport_id": 92,
+      "time": 1796335200,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 29128,
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": 1342661,
+        "name": "Krzysztof Bladziak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": 1051287,
+        "name": "Artur Kubiak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": 205597761
+    },
+    {
+      "id": 13545655,
+      "sport_id": 92,
+      "time": 1796335500,
+      "time_status": 0,
+      "league": {
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "1070032",
+        "id": 1070032,
         "name": "Danylo Us",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "342969",
+        "id": 342969,
         "name": "Dmitriy Kim",
         "image_id": 0,
         "cc": "ua"
       },
       "o_away": {
-        "id": "329039",
+        "id": 329039,
         "name": "Dmytro Kim",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612946"
+      "bet365_id": 205612946
     },
     {
-      "id": "13545483",
-      "sport_id": "92",
-      "time": "1796336100",
-      "time_status": "0",
+      "id": 13545483,
+      "sport_id": 92,
+      "time": 1796336100,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "641657",
+        "id": 641657,
         "name": "Nazar Danyliuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "184225",
+        "id": 184225,
         "name": "Bohdan Kohut",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612945"
+      "bet365_id": 205612945
     },
     {
-      "id": "13544203",
-      "sport_id": "92",
-      "time": "1796336700",
-      "time_status": "0",
+      "id": 13547594,
+      "sport_id": 92,
+      "time": 1796336400,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "815950",
+        "id": 821044,
+        "name": "Arkadiusz Skupinski",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": 934089,
+        "name": "Zbigniew Nocun",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": 205597762
+    },
+    {
+      "id": 13544203,
+      "sport_id": 92,
+      "time": 1796336700,
+      "time_status": 0,
+      "league": {
+        "id": 29128,
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": 815950,
         "name": "Rafal Stapor",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "968152",
+        "id": 968152,
         "name": "Karol Sulkowski",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": 205597777
     },
     {
-      "id": "13545451",
-      "sport_id": "92",
-      "time": "1796336700",
-      "time_status": "0",
+      "id": 13545451,
+      "sport_id": 92,
+      "time": 1796336700,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "774518",
+        "id": 774518,
         "name": "Vitalii Khamurda",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "329976",
+        "id": 329976,
         "name": "Oleksandr Naida",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612944"
+      "bet365_id": 205612944
     },
     {
-      "id": "13545432",
-      "sport_id": "92",
-      "time": "1796337000",
-      "time_status": "0",
+      "id": 13547380,
+      "sport_id": 92,
+      "time": 1796336700,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 29097,
+        "name": "TT Cup",
+        "cc": "cz"
+      },
+      "home": {
+        "id": 1242385,
+        "name": "Ondrej Hula",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": 823582,
+        "name": "Lukas Vich",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": 205646903
+    },
+    {
+      "id": 13545432,
+      "sport_id": 92,
+      "time": 1796337000,
+      "time_status": 0,
+      "league": {
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "376783",
+        "id": 376783,
         "name": "Serhii Rak",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "353392",
+        "id": 353392,
         "name": "Andrii Zeniuk",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612943"
+      "bet365_id": 205612943
     },
     {
-      "id": "13545405",
-      "sport_id": "92",
-      "time": "1796337300",
-      "time_status": "0",
+      "id": 13545405,
+      "sport_id": 92,
+      "time": 1796337300,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "328893",
+        "id": 328893,
         "name": "Artem Derevinskii",
         "image_id": 0,
         "cc": "ua"
       },
       "o_home": {
-        "id": "332735",
+        "id": 332735,
         "name": "Artem Derevynskyi",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "1331031",
+        "id": 1331031,
         "name": "Vadym Slabyshev",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612942"
+      "bet365_id": 205612942
     },
     {
-      "id": "13544232",
-      "sport_id": "92",
-      "time": "1796337900",
-      "time_status": "0",
+      "id": 13544232,
+      "sport_id": 92,
+      "time": 1796337900,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "677428",
+        "id": 677428,
         "name": "Miroslaw Lewczuk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "805944",
+        "id": 805944,
         "name": "Marian Brunner",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": 205597763
     },
     {
-      "id": "13545689",
-      "sport_id": "92",
-      "time": "1796337900",
-      "time_status": "0",
+      "id": 13545689,
+      "sport_id": 92,
+      "time": 1796337900,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "335666",
+        "id": 335666,
         "name": "Vasily Verbyany",
         "image_id": 0,
         "cc": null
       },
       "o_home": {
-        "id": "328847",
+        "id": 328847,
         "name": "Vasyl Verbianyi",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "348105",
+        "id": 348105,
         "name": "Dmytro Zeniuk",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612941"
+      "bet365_id": 205612941
     },
     {
-      "id": "13544080",
-      "sport_id": "92",
-      "time": "1796338200",
-      "time_status": "0",
+      "id": 13544080,
+      "sport_id": 92,
+      "time": 1796338200,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "815950",
+        "id": 815950,
         "name": "Rafal Stapor",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "678402",
+        "id": 678402,
         "name": "Arkadiusz Mugowski",
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": 205597778
     },
     {
-      "id": "13544231",
-      "sport_id": "92",
-      "time": "1796338500",
-      "time_status": "0",
+      "id": 13544231,
+      "sport_id": 92,
+      "time": 1796338500,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "312270",
+        "id": 312270,
         "name": "Adrian Panczyk",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "980063",
+        "id": 980063,
         "name": "Jakub Skorupa",
         "image_id": 0,
         "cc": null
@@ -11345,23 +10044,23 @@
       "ss": null
     },
     {
-      "id": "13544611",
-      "sport_id": "92",
-      "time": "1796338500",
-      "time_status": "0",
+      "id": 13544611,
+      "sport_id": 92,
+      "time": 1796338500,
+      "time_status": 0,
       "league": {
-        "id": "29128",
+        "id": 29128,
         "name": "TT Elite Series",
         "cc": null
       },
       "home": {
-        "id": "763494",
+        "id": 763494,
         "name": "Kamil Durak",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "813475",
+        "id": 813475,
         "name": "Lukasz Oracz",
         "image_id": 0,
         "cc": null
@@ -11369,129 +10068,129 @@
       "ss": null
     },
     {
-      "id": "13545523",
-      "sport_id": "92",
-      "time": "1796338500",
-      "time_status": "0",
+      "id": 13545523,
+      "sport_id": 92,
+      "time": 1796338500,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "328288",
+        "id": 328288,
         "name": "Serhii Skachenko",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "344677",
+        "id": 344677,
         "name": "Spartak Abalmaz",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612940"
+      "bet365_id": 205612940
     },
     {
-      "id": "13542918",
-      "sport_id": "92",
-      "time": "1796338800",
-      "time_status": "0",
+      "id": 13542918,
+      "sport_id": 92,
+      "time": 1796338800,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "752798",
+        "id": 752798,
         "name": "Petr Picek",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "362271",
+        "id": 362271,
         "name": "Tomas Andrle",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598577"
+      "bet365_id": 205598577
     },
     {
-      "id": "13542923",
-      "sport_id": "92",
-      "time": "1796338800",
-      "time_status": "0",
+      "id": 13542923,
+      "sport_id": 92,
+      "time": 1796338800,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "342540",
+        "id": 342540,
         "name": "Matous Klimenta",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "561176",
+        "id": 561176,
         "name": "Jiri Ruzicka",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598575"
+      "bet365_id": 205598575
     },
     {
-      "id": "13543670",
-      "sport_id": "92",
-      "time": "1796338800",
-      "time_status": "0",
+      "id": 13543670,
+      "sport_id": 92,
+      "time": 1796338800,
+      "time_status": 0,
       "league": {
-        "id": "22742",
+        "id": 22742,
         "name": "Czech Liga Pro",
         "cc": "cz"
       },
       "home": {
-        "id": "721338",
+        "id": 721338,
         "name": "Jan Pleskot",
         "image_id": 0,
         "cc": "cz"
       },
       "away": {
-        "id": "607888",
+        "id": 607888,
         "name": "Lubor Sulava",
         "image_id": 0,
         "cc": "cz"
       },
       "ss": null,
-      "bet365_id": "205598578"
+      "bet365_id": 205598578
     },
     {
-      "id": "13545489",
-      "sport_id": "92",
-      "time": "1796338800",
-      "time_status": "0",
+      "id": 13545489,
+      "sport_id": 92,
+      "time": 1796338800,
+      "time_status": 0,
       "league": {
-        "id": "22307",
+        "id": 22307,
         "name": "Setka Cup",
         "cc": "cz"
       },
       "home": {
-        "id": "1244800",
+        "id": 1244800,
         "name": "Ivan Romaniak",
         "image_id": 0,
         "cc": null
       },
       "away": {
-        "id": "341535",
+        "id": 341535,
         "name": "Denys Shcherbak",
         "image_id": 0,
         "cc": null
       },
       "ss": null,
-      "bet365_id": "205612939"
+      "bet365_id": 205612939
     },
     {
       "id": "13545618",
@@ -11540,7 +10239,33 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597779"
+    },
+    {
+      "id": "13547584",
+      "sport_id": "92",
+      "time": "1796339400",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "1342661",
+        "name": "Krzysztof Bladziak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "821044",
+        "name": "Arkadiusz Skupinski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597764"
     },
     {
       "id": "13545596",
@@ -11732,7 +10457,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597780"
     },
     {
       "id": "13545545",
@@ -11758,6 +10484,31 @@
       },
       "ss": null,
       "bet365_id": "205612934"
+    },
+    {
+      "id": "13547620",
+      "sport_id": "92",
+      "time": "1796340900",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "805944",
+        "name": "Marian Brunner",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1051287",
+        "name": "Artur Kubiak",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597765"
     },
     {
       "id": "13545450",
@@ -11806,7 +10557,8 @@
         "image_id": 0,
         "cc": null
       },
-      "ss": null
+      "ss": null,
+      "bet365_id": "205597766"
     },
     {
       "id": "13545487",
@@ -11832,6 +10584,31 @@
       },
       "ss": null,
       "bet365_id": "205612932"
+    },
+    {
+      "id": "13547556",
+      "sport_id": "92",
+      "time": "1796342100",
+      "time_status": "0",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "762910",
+        "name": "Kamil Rudomina",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "968152",
+        "name": "Karol Sulkowski",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": null,
+      "bet365_id": "205597781"
     }
   ]
 }
