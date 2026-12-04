@@ -1,0 +1,60 @@
+{
+  "success": 1,
+  "results": [
+    {
+      "id": "10309097",
+      "sport_id": "92",
+      "time": "1752771300",
+      "time_status": "3",
+      "league": {
+        "id": "29128",
+        "name": "TT Elite Series",
+        "cc": null
+      },
+      "home": {
+        "id": "728442",
+        "name": "Jakub Zochniak",
+        "image_id": 0,
+        "cc": null
+      },
+      "away": {
+        "id": "1152016",
+        "name": "Kacper Szurlej",
+        "image_id": 0,
+        "cc": null
+      },
+      "ss": "1-3",
+      "scores": {
+        "1": {
+          "home": "11",
+          "away": "6"
+        },
+        "2": {
+          "home": "6",
+          "away": "11"
+        },
+        "3": {
+          "home": "9",
+          "away": "11"
+        },
+        "4": {
+          "home": "2",
+          "away": "11"
+        }
+      },
+      "timeline": [],
+      "extra": {
+        "bestofsets": "5",
+        "stadium_data": {
+          "id": "69573",
+          "name": "OSP 2",
+          "city": "Czestochowa",
+          "country": "Poland",
+          "capacity": null,
+          "googlecoords": null
+        }
+      },
+      "confirmed_at": "1766724438"
+    }
+  ]
+}
